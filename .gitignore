@@ -1,0 +1,11 @@
+# Build output
+hello_world/build/
+build/
+
+# ESP-IDF / tooling (clone separately for build)
+esp-idf/
+.espressif/
+.v6.0-beta2/
+
+# IDE
+.vscode/
